@@ -9,20 +9,21 @@
         .player { background: #fff; border-radius: 8px; padding: 20px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); max-width: 600px; margin: auto; }
         h1 { text-align: center; color: #333; }
         ul { list-style: none; padding: 0; }
-        li { margin: 10px 0; }
-        a { text-decoration: none; color: #007bff; font-size: 18px; }
+        li { margin: 15px 0; }
+        a { text-decoration: none; color: #007bff; font-size: 18px; font-weight: bold; }
         a:hover { text-decoration: underline; }
-        audio { width: 100%; margin-top: 15px; }
+        audio { width: 100%; margin-top: 20px; }
     </style>
 </head>
 <body>
     <div class="player">
         <h1>🎵 我的私人音乐库</h1>
         <ul>
-                      <li><a href="Ce%20Frumoasa%20e%20Iubirea%20(人在上升期).mp3" target="player">Ce Frumoasa e Iubirea</a></li>
+            <!-- 这里的 song1.mp3 必须和你刚才重命名的文件一致 -->
+            <li><a href="song1.mp3" target="player">Ce Frumoasa e Iubirea (人在上升期)</a></li>
         </ul>
         
-        <!-- 这里加了一个 name="player"，点击上面的链接，音乐就会在这个框里播放 -->
+        <!-- 播放器 -->
         <audio controls name="player">
             您的浏览器不支持音频播放。
         </audio>
